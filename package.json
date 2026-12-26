@@ -43,19 +43,23 @@
     "pdfjs-dist": "6.3.289",
     "prismjs": "^1.30.0",
     "pyodide": "314.0.5",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "react-simple-code-editor": "^0.14.1",
     "ts-fsrs": "5.4.1"
   },
   "overrides": {
-    "ws": "8.21.0",
+    "ws": "8.23.1",
     "@esbuild-kit/core-utils": {
       "esbuild": "0.28.2"
+    },
+    "fflate": "0.7.5",
+    "vinext": {
+      "@vercel/og": "1.4.0"
     }
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.63.1",
+    "@cloudflare/vite-plugin": "1.72.4",
     "@cloudflare/workers-types": "5.20261006.1",
     "@eslint/js": "9.39.4",
     "@next/eslint-plugin-next": "16.2.6",
@@ -75,13 +79,13 @@
     "eslint-plugin-react-hooks": "7.1.1",
     "fake-indexeddb": "6.2.5",
     "globals": "16.4.0",
-    "react-server-dom-webpack": "19.2.8",
+    "react-server-dom-webpack": "19.2.9",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.59.3",
+    "typescript-eslint": "8.77.0",
     "vinext": "1.0.0-beta.10",
-    "vite": "8.3.0",
-    "wrangler": "4.149.0"
+    "vite": "8.3.7",
+    "wrangler": "4.176.1"
   },
   "type": "module",
   "license": "MIT"

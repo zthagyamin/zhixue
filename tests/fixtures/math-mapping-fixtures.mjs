@@ -39,7 +39,8 @@ export async function mappingFixture(t,example=reviewedCases[0],options={}){
  const db=await openD1();t.after(()=>db.sqlite.close());
  for(const sql of ['0023_practice_evidence_v1','0024_math_variant_mappings_v1'])if(!db.sqlite.prepare('SELECT name FROM sqlite_master WHERE name=?').get(sql==='0023_practice_evidence_v1'?'practice_evidence_v1':'math_variant_mappings_v1')&&!options.old)
   db.sqlite.exec(readFileSync(new URL(`../../drizzle/${sql}.sql`,import.meta.url),'utf8'));
- const scope={userId:'owner',libraryId:'library'},now=()=>new Date('2026-10-08T01:00:00.000Z'),access=new AccountStudyAccessStore(db.binding,now),secret='synthetic-mapping-device-credential-0000000000000000000';
+ // The INSERT compares grant expiry with SQLite's real clock. Freeze the fixture at setup time.
+ const scope={userId:'owner',libraryId:'library'},issuedAt=Date.now(),now=()=>new Date(issuedAt),access=new AccountStudyAccessStore(db.binding,now),secret='synthetic-mapping-device-credential-0000000000000000000';
  await access.register(scope.userId,{grantId:'publisher',libraryId:scope.libraryId,tokenHash:await machineTokenHash(secret),label:'Synthetic publisher',expectedProfileRevision:0,replaceLibrary:false});
  const device={principal:await access.activate(secret)},browser={principal:{kind:'browser',userId:scope.userId}};
  const source=reviewedSource(example);delete source.item.contentHash;

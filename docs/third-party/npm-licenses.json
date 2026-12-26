@@ -75,13 +75,13 @@
     },
     {
       "name": "react",
-      "version": "19.2.8",
+      "version": "19.2.9",
       "license": "MIT",
       "repository": "https://github.com/react/react.git"
     },
     {
       "name": "react-dom",
-      "version": "19.2.8",
+      "version": "19.2.9",
       "license": "MIT",
       "repository": "https://github.com/react/react.git"
     },
@@ -99,7 +99,7 @@
     },
     {
       "name": "@cloudflare/vite-plugin",
-      "version": "1.63.1",
+      "version": "1.72.4",
       "license": "MIT",
       "repository": "https://github.com/cloudflare/workers-sdk.git"
     },
@@ -219,7 +219,7 @@
     },
     {
       "name": "react-server-dom-webpack",
-      "version": "19.2.8",
+      "version": "19.2.9",
       "license": "MIT",
       "repository": "https://github.com/react/react.git"
     },
@@ -237,7 +237,7 @@
     },
     {
       "name": "typescript-eslint",
-      "version": "8.59.3",
+      "version": "8.77.0",
       "license": "MIT",
       "repository": "https://github.com/typescript-eslint/typescript-eslint.git"
     },
@@ -249,13 +249,13 @@
     },
     {
       "name": "vite",
-      "version": "8.3.0",
+      "version": "8.3.7",
       "license": "MIT",
       "repository": "git+https://github.com/vitejs/vite.git"
     },
     {
       "name": "wrangler",
-      "version": "4.149.0",
+      "version": "4.176.1",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/cloudflare/workers-sdk.git"
     }
